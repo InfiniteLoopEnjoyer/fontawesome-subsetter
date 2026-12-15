@@ -10,7 +10,7 @@ Gem::Specification.new do | spec |
   spec.description   = "Scans your views and helpers for icon() calls, subsets FontAwesome WOFF2 fonts via pyftsubset, " \
                         "and generates minimal CSS. Includes a Puma plugin for development watch mode, a Rails view helper, " \
                         "and a rake task that hooks into assets:precompile."
-  spec.homepage      = "https://github.com/optimuspwnius/fontawesome-subsetter"
+  spec.homepage      = "https://github.com/InfiniteLoopEnjoyer/fontawesome-subsetter"
   spec.license       = "MIT"
   spec.metadata["homepage_uri"]      = spec.homepage
   spec.metadata["source_code_uri"]   = spec.homepage

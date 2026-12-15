@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.11] - 2026-12-15
+
+### Changed
+
+- Gem homepage, source and changelog links now point to the repository's new GitHub location
+
 ## [0.1.10] - 2026-12-15
 
 ### Added
