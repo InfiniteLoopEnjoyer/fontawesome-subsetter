@@ -44,6 +44,7 @@ vendor/
       fa-regular-400.woff2
       fa-brands-400.woff2
       fa-duotone-900.woff2
+      fa-light-300.woff2
       fa-thin-100.woff2
 ```
 
@@ -57,6 +58,14 @@ The gem provides an `icon` helper available in all views:
 = icon(:fas, :download, "Download", class: "mr-1")
 = icon(:far, :check)
 = icon(:fab, :github)
+```
+
+ViewComponent 4 components don't inherit Rails view helpers, so include the helper in components that use it:
+
+```ruby
+class NavComponent < ViewComponent::Base
+  include FontawesomeSubsetter::IconHelper
+end
 ```
 
 ### 2. Puma Plugin (Development Watch Mode)
@@ -91,7 +100,7 @@ rake fontawesome:subset
 # config/initializers/fontawesome_subsetter.rb
 FontawesomeSubsetter.configure do | config |
   # Paths to scan for icon() calls (defaults shown)
-  config.scan_globs = ["app/views/**/*.slim", "app/helpers/**/*.rb"]
+  config.scan_globs = ["app/views/**/*.slim", "app/helpers/**/*.rb", "app/components/**/*.{slim,rb}"]
 
   # Regex to match icon() calls (default shown)
   config.icon_regex = /icon\(\s*:(?<prefix>fas|far|fab|fad|fal|fat)\s*,\s*:(?<icon>[\w_\-]+)\b/

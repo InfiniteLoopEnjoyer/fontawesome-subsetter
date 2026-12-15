@@ -1,7 +1,7 @@
 namespace :fontawesome do
 
   desc "Build FontAwesome, subsetting icons and shaking out unused CSS."
-  task :subset do
+  task subset: :environment do
     require "fontawesome_subsetter"
 
     subsetter = FontawesomeSubsetter::Subsetter.new

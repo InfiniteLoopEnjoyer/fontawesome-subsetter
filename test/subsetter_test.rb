@@ -36,6 +36,21 @@ class SubsetterTest < Minitest::Test
     assert Dir.exist?(webfonts_dir)
   end
 
+  # --- Font files ---
+
+  def test_each_style_uses_its_own_font_file
+    expected = {
+      "fas" => "fa-solid-900.woff2",
+      "far" => "fa-regular-400.woff2",
+      "fal" => "fa-light-300.woff2",
+      "fat" => "fa-thin-100.woff2",
+      "fad" => "fa-duotone-900.woff2",
+      "fab" => "fa-brands-400.woff2"
+    }
+
+    assert_equal expected, styles.to_h { |s| [s[:prefix], s[:file]] }
+  end
+
   # --- scan_files_and_update_caches ---
 
   def test_scan_detects_solid_icons

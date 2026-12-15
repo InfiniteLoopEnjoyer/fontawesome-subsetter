@@ -30,7 +30,7 @@ module FontawesomeSubsetter
     AVAILABLE_FEATURES = ["sizing", "widths", "list", "bordered", "animated", "rotated-flipped", "stacked"].freeze
 
     def initialize
-      @scan_globs = ["app/views/**/*.slim", "app/helpers/**/*.rb"]
+      @scan_globs = ["app/views/**/*.slim", "app/helpers/**/*.rb", "app/components/**/*.{slim,rb}"]
       @watch_file_type_regex = /\.(slim|rb)$/
       @icon_regex = /icon\(\s*:(?<prefix>fas|far|fab|fad|fal|fat)\s*,\s*:(?<icon>[\w_\-]+)\b/
       @variables = {}

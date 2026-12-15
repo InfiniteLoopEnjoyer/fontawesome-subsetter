@@ -8,10 +8,6 @@ module FontawesomeSubsetter
       end
     end
 
-    rake_tasks do
-      load File.expand_path("../tasks/fontawesome_subsetter.rake", __dir__)
-    end
-
   end
 
 end

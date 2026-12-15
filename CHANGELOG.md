@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.10] - 2026-12-15
+
+### Added
+
+- `app/components/**/*.{slim,rb}` to the default `config.scan_globs`, matching the directories the Puma plugin already watches
+
+### Fixed
+
+- Light icons (`:fal`) now subset `fa-light-300.woff2` instead of `fa-thin-100.woff2`, which left the generated CSS pointing at a missing font and clashed with thin icons (`:fat`)
+- `fontawesome:subset` no longer runs its build twice
+- `rake fontawesome:subset` now loads the app's environment, so `config/initializers/fontawesome_subsetter.rb` is respected when the task is run on its own
+
 ## [0.1.9] - 2026-04-23
 
 ### Added

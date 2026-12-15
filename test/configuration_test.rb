@@ -8,7 +8,7 @@ class ConfigurationTest < Minitest::Test
 
   def test_default_scan_globs
     config = FontawesomeSubsetter.configuration
-    assert_equal ["app/views/**/*.slim", "app/helpers/**/*.rb"], config.scan_globs
+    assert_equal ["app/views/**/*.slim", "app/helpers/**/*.rb", "app/components/**/*.{slim,rb}"], config.scan_globs
   end
 
   def test_default_watch_file_type_regex
