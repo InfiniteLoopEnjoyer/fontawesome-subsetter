@@ -3,8 +3,8 @@ require_relative "lib/fontawesome_subsetter/version"
 Gem::Specification.new do | spec |
   spec.name          = "fontawesome_subsetter"
   spec.version       = FontawesomeSubsetter::VERSION
-  spec.authors       = ["16554289+optimuspwnius@users.noreply.github.com"]
-  spec.email         = ["16554289+optimuspwnius@users.noreply.github.com"]
+  spec.authors       = ["16554289+InfiniteLoopEnjoyer@users.noreply.github.com"]
+  spec.email         = ["16554289+InfiniteLoopEnjoyer@users.noreply.github.com"]
 
   spec.summary       = "FontAwesome subsetter for Rails — tree-shakes unused icons from font files and CSS."
   spec.description   = "Scans your views and helpers for icon() calls, subsets FontAwesome WOFF2 fonts via pyftsubset, " \
